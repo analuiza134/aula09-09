@@ -1,0 +1,61 @@
+/* tag de comentaqrio */
+/* podemos selecionar uma tag pelo nome, pelo id (identificar unico ou pela classe.) */
+body{
+    /* alterar a cor de fundo do site */
+    background-color: rgb(121, 151, 153);
+    /* inserir uma imagem no fundo do site */
+    background-image: url(1_whatsapp_image_2025_03_28_at_18_43_04-35673875.jpeg);
+    /* faz com que a imagem não repita */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+p{
+  color: crimson;  
+}
+/* sempre que chamamos uma tag pelo id, adicionamos o sinal de "#" no in inicio */
+#gabi{
+    color: yellowgreen;
+}
+/* sempre que achamos uma tag pela classe adicionamos o sinal de "." no inicio  */
+.titulo{
+    /* adicionar um sublinhado ao texto */
+   text-decoration: underline;
+   /* alterar o nome da fonte, mnedidas em (px,rem) */
+   font-size: 16px;
+   /* selecionar a familia de fonte */
+   font-family: Arial, Helvetica, sans-serif;
+   /* alterar o nivel de negrito da fonte */
+   font-weight: 400;
+}
+
+img{
+   /* alterar a altura da imagem  */
+    height: 500px;
+    /* altura a largura da imagem */
+    width: 500px;
+}
+ 
+ul{
+    /* alterar o estilo da lista */
+    list-style: none;
+    display: flex;
+  
+       
+      
+   
+}
+ul > li {
+     /* criar um espaço interno */
+        padding: 10px;
+        /* alterar o arrendodamento dos intens */
+        border-radius:  10px;
+        /* alterar a cor do fundo */
+    background-color: blanchedalmond;
+        /* criar um espaço entre os intens */
+        gap:  10px;
+        /* alterar a cor da fonte */
+}
+
+ul > li > a{ 
+    color: rgb(212, 58, 58);
+            text-decoration: none;}
